@@ -1,8 +1,6 @@
-Welcome to the SoloTournamentCreator wiki!
-
 Application usage in Admin mode :  
   
-**Open Tournaments : ** 
+**Open Tournaments** :  
 ![Open Tournaments](https://github.com/Belterius/SoloTournamentCreator/blob/master/SoloTournamentCreatorTests/WikiImage/STC_MainWindow.jpg) 
 
 From the Open Tournaments menu it is possible on the left side to see all current Open Tournament, the name of the tournament is displayed, and the number of players currently registered out of the total possible to complete all the teams.
@@ -26,7 +24,7 @@ The number of Team represent the maximum number of team that will be created for
 Note that there is no minimum number of team, but at least 8 completes teams are required to enable the Tournament Code feature.  
 It is possible to decide if the Tournament should have a loser bracket, if not then there will only be a third place match.  
 
-**Started Tournaments :  **
+**Started Tournaments** :  
 ![Started Tournaments](https://github.com/Belterius/SoloTournamentCreator/blob/master/SoloTournamentCreatorTests/WikiImage/STC_StartedTournament.jpg)  
 
 This menu allow to see all currently ongoing Tournaments.  
@@ -41,4 +39,19 @@ To do that, select a player that wish to swap, and click the swap player button.
 See bracket :  
 ![Tournament Bracket](https://github.com/Belterius/SoloTournamentCreator/blob/master/SoloTournamentCreatorTests/WikiImage/STC_TournamentBracket.jpg)  
 
+Is is possible to access a visual display of the tournament brackets.
+When clicking on an available match location, new information will appear on the right side and allow the admin to select a winner of the match and possible score result. After confirmation the bracket will automatically update, and if required make a new match clickable.  
+A team in RED lost its last match, while a team in GREEN won its last match.  
+Once all the result have been entered, if a loser bracker was present a new button will allow the admin to merge the winner and loser bracket for the final match, please note that once the merging is done, it will not be possible to change any previous result.
 
+![Tournament Bracket Final](https://github.com/Belterius/SoloTournamentCreator/blob/master/SoloTournamentCreatorTests/WikiImage/STC_TournamentBracketFinal.jpg)  
+
+Once the tournament has a winner, the winning team matchs color will change to golden
+It is then advised to close the Bracket, and use the Archive tournament button.  
+
+
+**Archived Tournaments** :  
+![Archived Tournament](https://github.com/Belterius/SoloTournamentCreator/blob/master/SoloTournamentCreatorTests/WikiImage/STC_ArchivedTournament.jpg)  
+
+Once a tournament has been archived, even an admin cannot change the results, but it is still possible to see the teams, teams composition and tournament brackets.  
+A golden color will allow to easily find the team that won the tournament.
